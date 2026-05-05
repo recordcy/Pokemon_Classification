@@ -1,0 +1,3 @@
+results/*.pth
+data/
+__pycache__/
